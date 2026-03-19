@@ -1,0 +1,167 @@
+export const testimonials = [
+  {
+    id: "t1",
+    titulo: "Indicacao da influencer",
+    origem: "Parceria real no Instagram",
+    texto: "Publicacao real da colecao de Pascoa.",
+    midia: "./assets/images/imagessocial/a influencer.png",
+    alt: "Print de reel com indicacao da influencer mostrando presentes de Pascoa da Zadoni",
+    instagramUrl: "https://www.instagram.com/reel/DVuYcU7RVD2/?igsh=MWUwc2QyeGJua28xdg==",
+    instagramLabel: "Indicacao da influencer",
+    destaque: true,
+  },
+  {
+    id: "t2",
+    titulo: "Entrega real com buque",
+    origem: "Cliente real • Post no Instagram",
+    texto: "Entrega real publicada no Instagram.",
+    midia: "./assets/images/imagessocial/provasocial01.png",
+    alt: "Print de post do Instagram com casal segurando um buque da Zadoni",
+    instagramUrl: "https://www.instagram.com/p/DVfA7JfjQ-G_l0HUKpHtVG9WDdVTMKG5d4UuYk0/?igsh=ZXQzM3hwaDRsNHNj",
+    instagramLabel: "Post real do Instagram",
+  },
+  {
+    id: "t3",
+    titulo: "Comemoracao com presente Zadoni",
+    origem: "Cliente real • Reel no Instagram",
+    texto: "Reel real com entrega da Zadoni.",
+    midia: "./assets/images/imagessocial/provasocial02.png",
+    alt: "Print de reel do Instagram com casal e buque cone em comemoracao",
+    instagramUrl: "https://www.instagram.com/reel/DUKQoxyjNEI/?igsh=MTg1NHd1aHRsYW0xcg==",
+    instagramLabel: "Reel real do Instagram",
+  },
+  {
+    id: "t4",
+    titulo: "Entrega real em jantar especial",
+    origem: "Cliente real • Reel no Instagram",
+    texto: "Mais uma entrega real da Zadoni.",
+    midia: "./assets/images/imagessocial/provasocial03.png",
+    alt: "Print de reel do Instagram com casal e cone da Zadoni",
+    instagramUrl: "https://www.instagram.com/reel/DVNR5sTDX59/?igsh=MXdvOHJ1bWRmMHQxaQ==",
+    instagramLabel: "Reel real do Instagram",
+  },
+];
+
+export const instagramExtras = [
+  {
+    id: "extra-1",
+    label: "Ver outro reel real",
+    url: "https://www.instagram.com/reel/DVALextEdnT/?igsh=dDE3ODM5ajVxbW80",
+  },
+  {
+    id: "extra-2",
+    label: "Ver outra entrega real",
+    url: "https://www.instagram.com/reel/DVPh7rNET_j/?igsh=ZDd1Z2p1eHhnNTdi",
+  },
+];
+
+export const liveReservations = [
+  {
+    nome: "Helena",
+    bairro: "Centro",
+    acao: "reservou",
+    produto: "uma caixinha de Pascoa",
+  },
+  {
+    nome: "Carlos",
+    bairro: "Novo Horizonte",
+    acao: "escolheu",
+    produto: "um buque de Pascoa",
+  },
+  {
+    nome: "Fernanda",
+    bairro: "Parakana",
+    acao: "separou",
+    produto: "uma caixa com chocolate",
+  },
+  {
+    nome: "Juliana",
+    bairro: "Cidade Nova",
+    acao: "pediu",
+    produto: "uma entrega local",
+  },
+  {
+    nome: "Mateus",
+    bairro: "Jardim Europa",
+    acao: "garantiu",
+    produto: "um presente para hoje",
+  },
+  {
+    nome: "Camila",
+    bairro: "Nova Esperanca",
+    acao: "reservou",
+    produto: "uma pelucia de Pascoa",
+  },
+  {
+    nome: "Rafael",
+    bairro: "Via Oeste",
+    acao: "escolheu",
+    produto: "um kit premium",
+  },
+  {
+    nome: "Beatriz",
+    bairro: "Alto Bonito",
+    acao: "separou",
+    produto: "um presente com chocolate",
+  },
+  {
+    nome: "Lucas",
+    bairro: "Parque dos Carajas",
+    acao: "reservou",
+    produto: "um buque especial",
+  },
+  {
+    nome: "Mariana",
+    bairro: "Vila Planalto",
+    acao: "garantiu",
+    produto: "uma caixinha oficial",
+  },
+  {
+    nome: "Tiago",
+    bairro: "Residencial Canaa",
+    acao: "escolheu",
+    produto: "um presente para entrega hoje",
+  },
+  {
+    nome: "Larissa",
+    bairro: "Novo Horizonte 2",
+    acao: "reservou",
+    produto: "uma caixa ovo de Pascoa",
+  },
+  {
+    nome: "Patricia",
+    bairro: "Recanto dos Passaros",
+    acao: "separou",
+    produto: "uma surpresa de Pascoa",
+  },
+  {
+    nome: "Diego",
+    bairro: "Esplanada",
+    acao: "pediu",
+    produto: "um presente romantico",
+  },
+  {
+    nome: "Renata",
+    bairro: "Ouro Preto",
+    acao: "reservou",
+    produto: "uma entrega especial",
+  },
+  {
+    nome: "Joao",
+    bairro: "Maranhenses",
+    acao: "garantiu",
+    produto: "um cone de Pascoa",
+  },
+  {
+    nome: "Bianca",
+    bairro: "Parque dos Ipes",
+    acao: "escolheu",
+    produto: "um presente premium",
+  },
+  {
+    nome: "Gabriel",
+    bairro: "Novo Brasil",
+    acao: "reservou",
+    produto: "um presente de Pascoa",
+  },
+];
